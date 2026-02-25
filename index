@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Care Rwanda | Trusted Domestic Workers</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; background:#f7f7f7; color:#333; }
+    header { background:#0b6b3a; color:#fff; padding:40px 20px; text-align:center; }
+    section { padding:24px 16px; max-width:1000px; margin:auto; }
+    .nav{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:14px;}
+    .nav a{background:rgba(255,255,255,0.14); color:#fff; padding:8px 12px; border-radius:999px; font-weight:700; text-decoration:none;}
+    .nav a:hover{background:rgba(255,255,255,0.22);} 
+    .container{max-width:1000px; margin:auto;}
+    details{background:#fff; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1); padding:14px 16px;}
+    summary{cursor:pointer; font-weight:800; color:#0b6b3a;}
+    .muted{opacity:0.9; font-size:14px;}
+    h2 { color:#0b6b3a; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+    .card { background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    footer { background:#222; color:#fff; text-align:center; padding:20px; }
+    .cta { background:#0b6b3a; color:#fff; padding:20px; text-align:center; border-radius:8px; }
+    a { color:#0b6b3a; text-decoration:none; font-weight:bold; }
+
+    /* WhatsApp floating button */
+    .whatsapp-float{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:9999;
+      background:#25D366;
+      color:#fff;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      padding:12px 14px;
+      border-radius:999px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.18);
+      font-weight:700;
+    }
+    .whatsapp-float:hover{ filter:brightness(0.95); }
+    .whatsapp-float:active{ transform:translateY(1px); }
+    .wa-icon{
+      width:30px;
+      height:30px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      background:rgba(255,255,255,0.18);
+      border-radius:999px;
+      font-size:16px;
+      line-height:1;
+    }
+    .wa-text{ font-size:14px; }
+
+    @media (max-width: 420px){
+      .wa-text{ display:none; }
+      .whatsapp-float{ padding:12px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Home Care Rwanda</h1>
+  <p>Trusted Nannies, Babysitters, Housemaids, Cleaners & Chefs in Rwanda</p>
+  <p><b>Kinyarwanda:</b> Duhuza imiryango n’abakozi bo mu rugo bizewe mu Rwanda</p>
+</header>
+
+<div class="container">
+  <div class="nav">
+    <a href="#services">Services / Serivisi</a>
+    <a href="#why">Why Us?</a>
+    <a href="#contact">Contact</a>
+    <a href="#register">Register (Workers)</a>
+  </div>
+</div>
+
+<section id="services">
+  <h2>Our Services / Serivisi Dutanga</h2>
+  <div class="services">
+    <div class="card"><b>Nanny</b><br/>Long-term childcare<br/><i>Kurera abana igihe kirekire</i></div>
+    <div class="card"><b>Babysitter</b><br/>Hourly childcare<br/><i>Kurera abana amasaha</i></div>
+    <div class="card"><b>Housemaid</b><br/>Household work<br/><i>Gukora imirimo yo mu rugo</i></div>
+    <div class="card"><b>Cleaner</b><br/>Home & office cleaning<br/><i>Gusukura</i></div>
+    <div class="card"><b>Chef</b><br/>Private cooking services<br/><i>Umutetsi</i></div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>Why Choose Us? / Impamvu Waduhitamo</h2>
+  <ul>
+    <li>✔ Screened & trusted workers / Abakozi batoranyijwe neza</li>
+    <li>✔ Local & expat friendly / Abanyarwanda n'abanyamahanga</li>
+    <li>✔ Simple contracts / Amasezerano yoroshye</li>
+    <li>✔ Professional support / Serivisi y'umwuga</li>
+  </ul>
+</section>
+
+<!-- Floating WhatsApp Button -->
+<a class="whatsapp-float" href="https://wa.me/250788906386" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span class="wa-icon">💬</span>
+  <span class="wa-text">WhatsApp</span>
+</a>
+
+<section id="contact" class="cta">
+  <h2>Contact Us / Twandikire</h2>
+  <p class="muted">Ushaka umukozi cyangwa akazi? Twandikire kuri WhatsApp cyangwa Email.</p>
+  <p><b>Phone / WhatsApp:</b> +250 788906386</p>
+  <p>
+    <a href="https://wa.me/250788906386" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline; font-weight:700;">
+      Chat on WhatsApp / Vugana natwe kuri WhatsApp
+    </a>
+  </p>
+  <p><b>Email:</b> aupairrwanda@gmail.com</p>
+  <p>
+    <a href="mailto:aupairrwanda@gmail.com" style="color:#fff; text-decoration:underline; font-weight:700;">
+      Send Email / Ohereza Email
+    </a>
+  </p>
+  <p>Looking for a worker or a job? Contact us today.</p>
+</section>
+
+<section id="register">
+  <h2>Worker Registration / Kwiyandikisha kw’Abakozi</h2>
+  <details>
+    <summary>Open the form / Fungura form</summary>
+    <div style="margin-top:12px;">
+      <form id="workerForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" style="background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    <label>Full Name / Amazina yose</label><br/>
+    <input type="text" name="fullname" required style="width:100%; padding:8px; margin:8px 0;" />
+
+    <label>Phone Number / Telefoni</label><br/>
+    <input type="tel" name="phone" required style="width:100%; padding:8px; margin:8px 0;" />
+
+    <label>Location / Aho utuye</label><br/>
+    <input type="text" name="location" required style="width:100%; padding:8px; margin:8px 0;" />
+
+    <label>Job Type / Ubwoko bw’akazi</label><br/>
+    <select name="job" style="width:100%; padding:8px; margin:8px 0;">
+      <option>Nanny (Long-term childcare)</option>
+      <option>Babysitter (Hourly childcare)</option>
+      <option>Housemaid</option>
+      <option>Cleaner</option>
+      <option>Chef</option>
+    </select>
+
+    <label>Education Level / Urwego rw’amashuri</label><br/>
+    <select name="education" style="width:100%; padding:8px; margin:8px 0;">
+      <option>No formal education</option>
+      <option>Primary</option>
+      <option>O-Level</option>
+      <option>A-Level</option>
+      <option>Diploma</option>
+      <option>Bachelor’s Degree</option>
+      <option>Master’s Degree</option>
+    </select>
+
+    <label>Years of Experience / Imyaka y'uburambe</label><br/>
+    <input type="number" name="experience" style="width:100%; padding:8px; margin:8px 0;" />
+
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;">
+      <button type="submit" style="background:#0b6b3a; color:#fff; padding:10px 20px; border:none; border-radius:6px; cursor:pointer;">
+        Submit to Email / Ohereza kuri Email
+      </button>
+      <button type="button" id="waSend" style="background:#25D366; color:#fff; padding:10px 20px; border:none; border-radius:6px; cursor:pointer;">
+        Send via WhatsApp / Ohereza kuri WhatsApp
+      </button>
+    </div>
+  </form>
+    </div>
+  </details>
+</section>
+
+<footer>
+  <p>© 2026 Home Care Rwanda. All rights reserved.</p>
+</footer>
+
+<script>
+  // 1) Replace this with your business WhatsApp number (format: 2507XXXXXXXX)
+  const BUSINESS_WA_NUMBER = "250788906386"; // <-- Replace with your real WhatsApp number (e.g. 250788123456)
+
+  // WhatsApp: send the filled worker details as a message
+  const waBtn = document.getElementById('waSend');
+  const form = document.getElementById('workerForm');
+
+  function val(name){
+    const el = form.querySelector(`[name="${name}"]`);
+    return el ? (el.value || '').trim() : '';
+  }
+
+  waBtn.addEventListener('click', () => {
+    const fullName = val('fullname');
+    const phone = val('phone');
+    const location = val('location');
+    const job = val('job');
+    const education = val('education');
+    const experience = val('experience');
+
+    const message =
+`Home Care Rwanda – Worker Registration
+
+` +
+`Full Name / Amazina: ${fullName}
+` +
+`Phone / Telefoni: ${phone}
+` +
+`Location / Aho atuye: ${location}
+` +
+`Job / Akazi: ${job}
+` +
+`Education / Amashuri: ${education}
+` +
+`Experience (years) / Uburambe: ${experience}`;
+
+    const url = `https://wa.me/${BUSINESS_WA_NUMBER}?text=${encodeURIComponent(message)}`;
+    window.open(url, '_blank');
+  });
+</script>
+
+</body>
+</html>
